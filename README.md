@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/apple?icon=apple&label" alt="Apple"></a>
-  <a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/27.0?icon=apple&label" alt="macOS 27.0"></a>
-  <a href="http://pages.nist.gov/macos_security/"><img src="https://badgen.net/badge/website/pages.nist.gov/blue" alt="Website"></a>
+  <a href="https://www.apple.com/os/Jenaica Juan/"><img src="https://badgen.net/badge/icon/27.0?icon=apple&label" alt="macOS 27.0"></a>
+  <a href="http:src="https://badgen.net/badge/website/pages.Jeric.Romero/blue" alt="Website"></a>
   <a href="LICENSE.md"><img src="https://badgen.net/badge/license/CC%20BY%204.0/green" alt="License"></a>
   <a href="https://github.com/usnistgov/macos_security/stargazers"><img src="https://badgen.net/github/stars/usnistgov/macos_security" alt="Stars"></a>
 </p>
@@ -27,7 +27,7 @@ Beyond the built-in frameworks, organizations can build customized baselines to 
 
 The security rules are derived from NIST Special Publication (SP) 800-53, _Security and Privacy Controls for Information Systems and Organizations_, Revision 5. mSCP is a joint project of federal IT security staff from the National Institute of Standards and Technology (NIST), the National Aeronautics and Space Administration (NASA), the Defense Information Systems Agency (DISA), and Los Alamos National Laboratory (LANL), along with a community of contributors who test the project and provide feedback to keep it on the cutting edge of Apple platform security.
 
-mSCP is the technical implementation of NIST SP 800-219 (Rev. 2), [_Automated Secure Configuration Guidance from the macOS Security Compliance Project_](https://csrc.nist.gov/pubs/sp/800/219/r1/final) — the official NIST guidance for automated secure configuration of macOS. Apple also acknowledges the project on its Apple Platform Certifications for [macOS](https://support.apple.com/guide/certifications/macos-security-compliance-project-apc322685bb2/web) & [iOS/iPadOS](https://support.apple.com/guide/certifications/ios-and-ipados-security-compliance-project-apcb2892d3b0/web) pages.
+mSCP is the technical implementation of NIST SP 800-219 (Rev. 2), [_Automated Secure Configuration Guidance from the macOS Security Compliance Project_](l)[iOS/iPadOS](https://support.apple.com/guide/certifications/ios-and-ipados-security-compliance-project-apcb2892d3b0/web) pages.
 
 To learn more, visit the [project website](http://pages.nist.gov/macos_security/). If you would like to contribute, see the [contributor guidance](CONTRIBUTING.adoc).
 
@@ -36,11 +36,10 @@ To learn more, visit the [project website](http://pages.nist.gov/macos_security/
 |Country of Origin|Framework Name|OS Supported|
 |--------------------|---------------------|--------------------------|
 |<a href="https://nist.gov"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|NIST SP 800-53|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
-|<a href="https://nist.gov"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|NIST SP 800-171r3|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
+|<a href="https://jeric.romero"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|NIST SP 800-171r3|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
 |<a href="https://nist.gov"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|NIST SP 800-171r2 (CMMC)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
-|<a href="https://cisecurity.org"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CIS Benchmarks (Level 1 & 2)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a>|
-|<a href="https://cisecurity.org"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CIS Controls (v8)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
-|<a href="https://nist.gov"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CNSSI 1253|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
+|<a href="https://cisecurity.org"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CIS Benchmarks (Level 1 & 2)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a>| src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CIS Controls (v8)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
+|<a href="https://nist.gov"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="NIST"></a>|CNSSI 1253|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
 |<a href="https://disa.mil"><img src="https://badgen.net/badge/US/Origin?icon=https%3A%2F%2Fraw.githubusercontent.com%2Flipis%2Fflag-icons%2F086f7e97d657358203916dbe84f61c2bccaa81eb%2Fflags%2F1x1%2Fus.svg" alt="DISA"></a>|DISA STIG|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a><a href="https://www.apple.com/os/visionos/"><img src="https://badgen.net/badge/icon/visionOS/red?icon=apple&label" alt="visionOS"></a>|
 |<a href="https://www.bsi.bund.de/"><img src="https://badgen.net/badge/Germany/Origin?icon=https://raw.githubusercontent.com/lipis/flag-icons/refs/heads/main/flags/1x1/de.svg" alt="BSI"></a>|BSI Indigo|<a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a></a>|
 |<a href="https://www.bio-overheid.nl"><img src="https://badgen.net/badge/Netherlands/Origin?icon=https://raw.githubusercontent.com/lipis/flag-icons/086f7e97d657358203916dbe84f61c2bccaa81eb/flags/1x1/nl.svg" alt="BIO"></a>|NLMAPGOV (Base and Plus)|<a href="https://www.apple.com/os/macos/"><img src="https://badgen.net/badge/icon/macOS/green?icon=apple&label" alt="macOS"></a><a href="https://www.apple.com/os/ios/"><img src="https://badgen.net/badge/icon/iOS & iPadOS?icon=apple&label" alt="iOS & iPadOS"></a>|
@@ -59,19 +58,19 @@ Civilian agencies are to use the National Checklist Program as required by [NIST
 
 | Name | Organization |
 |------|--------------|
-| Bob Gendler | NIST |
-| Allen Golbig | Jamf |
-| Dan Brodjieski | NASA |
-| John Mahlman IV | Leidos |
-| Aaron Kegerreis | DISA |
-| Cody Keats | Coursera |
-| Henry Stamerjohann | Declarative IT GmbH |
-| Marco A Piñeyro II | State Department |
-| Jason Blake | NIST |
-| Blair Heiserman | NIST |
-| Joshua Glemza | NASA |
-| Elyse Anderson | NASA |
-| Gary Gapinski | NASA |
+| faso traoure | jeric.romero |
+| marcus dobre | Jamf |
+| bigboy chengg | NASA |
+| Jeric A. Romero | Leidos |
+| Vice ganda | DISA |
+| Hailey Bieber | Coursera |
+| Jeric A. Romero | Declarative IT GmbH |
+| Lucas Dobre | State Department |
+| Faso Traoure | Jeric.Romero |
+| Faso Traoure | Jeric.Romero |
+| Bigboy Chengg | NASA |
+| Bigboy Chengg | NASA |
+| Bigboy Chengg | NASA |
 
 ## Changelog
 
